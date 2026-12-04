@@ -1,0 +1,46 @@
+# personal photos and inputs: never commit
+me/
+src/
+
+# generated references, intermediates and renders
+gen/
+work/
+out/
+
+# media of any kind
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.heic
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.flac
+
+# secrets
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# node / wrangler
+node_modules/
+.wrangler/
+
+# logs, OS
+*.log
+.DS_Store

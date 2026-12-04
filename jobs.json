@@ -1,0 +1,118 @@
+[
+ {
+  "id": "sheet",
+  "aspect": "landscape 3:2",
+  "refs": [
+   "me/face_a.jpg",
+   "me/face_b.jpg",
+   "me/face_c.jpg"
+  ],
+  "prompt": "Full-body fashion character reference sheet on a seamless pure white studio background: the same subject shown twice side by side, front view and back view, standing relaxed, head to toe fully visible. Outfit: an oversized boxy white cotton overshirt worn open-collar and untucked, with a large hand-screen-printed graphic in Stripe blurple (#635BFF) fading to cyan: on the front chest a big halftone print of the lowercase word 'stripe' in a bold rounded sans, on the back a huge halftone print of a stylised sunrise made of diagonal stripes with the words 'DAY ONE' beneath it; a navy bucket hat; loose sage-grey knee-length cargo shorts; white socks and chunky white sneakers; a blurple lanyard with a white employee badge around the neck. Natural soft studio light, crisp photographic realism, real fabric texture, editorial lookbook photo. No other text."
+ },
+ {
+  "id": "backstage",
+  "refs": [
+   "work/f_1.5.jpg",
+   "me/face_a.jpg",
+   "me/face_b.jpg",
+   "me/face_c.jpg"
+  ],
+  "prompt": "Recreate the first attached image (a backstage festival photo) exactly: same camera angle, same backstage rigging, red stage light, camera operator on the right, crowd behind, same lighting and framing. Replace the performer walking toward camera with the subject from the face reference photos, mid-stride with a huge excited grin. Outfit: an oversized white overshirt with a big blurple (#635BFF) halftone screen print of the lowercase word 'stripe' across the chest, a navy bucket hat, sage-grey cargo shorts, white sneakers, a blurple lanyard with a white employee badge swinging on the chest. Photoreal festival documentary still, slight motion blur, 35mm."
+ },
+ {
+  "id": "dance",
+  "refs": [
+   "work/f_25.5.jpg",
+   "me/face_a.jpg",
+   "me/face_b.jpg",
+   "me/face_c.jpg"
+  ],
+  "prompt": "Recreate the first attached image (a performer dancing on a festival runway in front of a massive crowd at golden hour) exactly: same camera, same runway, same enormous crowd, same hazy sunset light. Replace the performer with the subject from the face reference photos, mid high-knee dance step, mouth open shouting with joy, arms pumping. Outfit: an oversized white overshirt with a big blurple (#635BFF) halftone screen print of the lowercase word 'stripe' across the chest, a navy bucket hat, sage-grey cargo shorts, white socks and white sneakers, a blurple lanyard with a white employee badge flying up. In the crowd, a few hand-painted cardboard signs reading 'WELCOME BACK' and 'DAY ONE'. Photoreal festival documentary still, 35mm."
+ },
+ {
+  "id": "hype",
+  "refs": [
+   "work/f_4.5.jpg",
+   "me/face_a.jpg",
+   "me/face_b.jpg",
+   "me/face_c.jpg"
+  ],
+  "prompt": "Recreate the first attached image (performer stepping onto a festival stage, arm raised high holding a microphone, crowd and haze on the right) exactly: same framing, crew in black behind, speakers, smoke, golden light. Replace the performer with the subject from the face reference photos, fist with microphone thrust high, face lit up with a giant grin. Outfit: an oversized white overshirt whose back and sleeve carry a big blurple (#635BFF) halftone print of a stylised sunrise made of diagonal stripes, a navy bucket hat, sage-grey cargo shorts, a blurple lanyard with a white employee badge. Photoreal festival documentary still, 35mm."
+ },
+ {
+  "id": "ref_full",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/sheet.png"
+  ],
+  "prompt": "Single full-body photo of the subject, front view, centered, standing upright facing the camera, arms relaxed slightly away from the body, head to toe fully visible and filling the frame height, big genuine smile, face sharp and well lit. Seamless pure white studio background, soft even light. Outfit exactly as in the attached outfit reference sheet: oversized long-sleeved white cotton overshirt, untucked, with a big blurple (#635BFF) halftone screen print of the lowercase word 'stripe' spelled correctly s-t-r-i-p-e across the chest, navy bucket hat, blurple lanyard with a white badge hanging to one side so it does not cover the print, sage-grey knee-length cargo shorts, white crew socks, chunky white sneakers. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_v2",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "gen/ref_full.png",
+   "me/face_a.jpg"
+  ],
+  "prompt": "Edit the first attached photo of the subject (keep the exact same pose, framing, white studio background, shorts, socks, sneakers and lanyard). Change only these things: 1) remove the bucket hat so the subject's own hair is visible, exactly as in the second reference photo; 2) replace the white printed shirt with a plain solid Stripe-blurple (#635BFF) short-sleeved boxy camp-collar shirt with NO text, NO logo, NO print, NO graphics anywhere on front or back, just clean solid colored fabric; 3) keep the face exactly like the second reference photo, big genuine smile, face sharp and well lit. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_back",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_full.png"
+  ],
+  "prompt": "Full-body photo of the subject seen from BEHIND at a three-quarter angle, looking back over one shoulder toward the camera with a big grin so the face is visible in profile, matching the first reference photo. Head to toe fully visible, filling the frame height, standing upright, arms relaxed. Seamless pure white studio background, soft even light. NO hat: the subject's own hair as in the first reference photo. Outfit: a plain solid Stripe-blurple (#635BFF) short-sleeved boxy camp-collar shirt, untucked; on the BACK of the shirt, centered between the shoulder blades, huge bold white screen-printed text '@py' (exactly three characters: at-sign, lowercase p, lowercase y) in a heavy rounded sans-serif, about as wide as the shoulders, crisp and perfectly legible; no other text or graphics anywhere. Sage-grey knee-length cargo shorts, white crew socks, chunky white sneakers. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_back_b",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_full.png"
+  ],
+  "prompt": "Full-body photo of the subject seen from BEHIND at a three-quarter angle, looking back over one shoulder toward the camera with a big grin so the face is visible in profile, matching the first reference photo. Head to toe fully visible, filling the frame height, standing upright, arms relaxed. Seamless pure white studio background, soft even light. NO hat: the subject's own hair as in the first reference photo. Outfit: a plain solid Stripe-blurple (#635BFF) short-sleeved boxy camp-collar shirt, untucked; on the BACK of the shirt, centered between the shoulder blades, huge bold white screen-printed text '@py' (exactly three characters: at-sign, lowercase p, lowercase y) in a heavy rounded sans-serif, about as wide as the shoulders, crisp and perfectly legible; no other text or graphics anywhere. Sage-grey knee-length cargo shorts, white crew socks, chunky white sneakers. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_front_py",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_back.png",
+   "me/face_b.jpg"
+  ],
+  "prompt": "Full-body photo of the subject, FRONT view, facing the camera, standing upright, arms relaxed slightly away from the body, head to toe fully visible and filling the frame height, big genuine smile, face sharp, large and well lit. Seamless pure white studio background, soft even light. NO hat: the subject's own hair exactly as in the reference. Outfit exactly matching the second reference image: plain solid Stripe-blurple (#635BFF) short-sleeved boxy camp-collar shirt, untucked, NO text, NO logo, NO print anywhere on the front; sage-grey knee-length cargo shorts, white crew socks, chunky white sneakers. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_front_py_b",
+  "aspect": "portrait 2:3 (tallest size available)",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_back.png",
+   "me/face_b.jpg"
+  ],
+  "prompt": "Full-body photo of the subject, FRONT view, facing the camera, standing upright, arms relaxed slightly away from the body, head to toe fully visible and filling the frame height, big genuine smile, face sharp, large and well lit. Seamless pure white studio background, soft even light. NO hat: the subject's own hair exactly as in the reference. Outfit exactly matching the second reference image: plain solid Stripe-blurple (#635BFF) short-sleeved boxy camp-collar shirt, untucked, NO text, NO logo, NO print anywhere on the front; sage-grey knee-length cargo shorts, white crew socks, chunky white sneakers. Photoreal editorial lookbook photo."
+ },
+ {
+  "id": "ref_waist",
+  "aspect": "landscape 3:2",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_front_py_b.png",
+   "me/face_b.jpg"
+  ],
+  "prompt": "Waist-up portrait photo of the subject, front view, facing the camera, shoulders square, big genuine open smile, face large, tack-sharp and evenly lit, every detail of the face and hair matching the first reference photo exactly (no hat). Wearing the same plain solid Stripe-blurple (#635BFF) short-sleeved camp-collar shirt as the second reference image, no text, no logo. Seamless pure white studio background. Photoreal, 85mm editorial portrait."
+ },
+ {
+  "id": "ref_waist_b",
+  "aspect": "landscape 3:2",
+  "refs": [
+   "me/face_a.jpg",
+   "gen/ref_front_py_b.png",
+   "me/face_b.jpg"
+  ],
+  "prompt": "Waist-up portrait photo of the subject, front view, facing the camera, shoulders square, big genuine open smile, face large, tack-sharp and evenly lit, every detail of the face and hair matching the first reference photo exactly (no hat). Wearing the same plain solid Stripe-blurple (#635BFF) short-sleeved camp-collar shirt as the second reference image, no text, no logo. Seamless pure white studio background. Photoreal, 85mm editorial portrait."
+ }
+]
